@@ -1,5 +1,7 @@
 # Voxy Metal for Minecraft 26.3 — EXPERIMENTAL / UNOFFICIAL
 
+> **Cubism fork.** This fork adds compatibility with the [Cubism](https://github.com/CoolpickB/Cubism) cube-planet mod: Cubism's existing Voxy integration (per-face bound stores, rings, wedge clip, lightmaps) now works on the Metal renderer, with the released Cubism jar. See [docs/CUBISM.md](docs/CUBISM.md) for what changed and what was tested. Build the jar yourself (below); the release links further down point at the upstream port, which crashes with Cubism.
+
 Native Apple Metal renders Voxy LODs; Minecraft and the final IOSurface compositor use OpenGL. This is an experimental version port, **NOT an official Voxy release**.
 
 **[Experimental pre-release and JAR](https://github.com/udmur1/voxy-mseries-support/releases/tag/metal-26.3-experimental.1).** The owner reports redistribution permissions obtained from relevant Voxy/Metal rights holders and explicitly authorized publication despite incomplete native notice coverage. This is not a claim of complete third-party notice compliance.
@@ -7,10 +9,10 @@ Native Apple Metal renders Voxy LODs; Minecraft and the final IOSurface composit
 | Component | Development target |
 | --- | --- |
 | Minecraft / Voxy baseline | 26.3 / upstream 0.2.20-beta |
-| Experimental mod version | 0.2.20-metal.26.3.experimental.1 |
+| Experimental mod version | 0.2.20-metal.26.3.experimental.1-cubism.1 |
 | Java | JDK 25, arm64 |
-| Fabric Loader / API | 0.19.5 / 0.160.5+26.3 |
-| Sodium | mc26.3-0.9.3-alpha.1-fabric |
+| Fabric Loader / API | 0.20.1 / 0.165.0+26.3 (Cubism needs Loader ≥ 0.20.1) |
+| Sodium | mc26.3-0.9.3-beta.1-fabric |
 | LWJGL | 3.4.3 |
 | Validation host | Apple M3, 8 GB, macOS 26.6 (25G72) |
 
